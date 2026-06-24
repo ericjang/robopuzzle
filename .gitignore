@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated outputs (recreated on each run)
+vis/
+logs/
+results/
+MUJOCO_LOG.TXT
+
+# Local editor / tool config
+.claude/
+.DS_Store

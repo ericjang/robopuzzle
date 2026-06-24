@@ -1,0 +1,584 @@
+<mujoco model="mobile_piper">
+  <compiler angle="radian" meshdir="piper_assets" />
+
+  <size nkey="2" />
+
+  <default>
+    <default class="left/main">
+      <default class="left/piper">
+        <joint armature="0.005" frictionloss="0.3" />
+        <general forcerange="-100 100" biastype="affine" biasprm="0 -1" />
+        <default class="left/finger">
+          <joint type="slide" frictionloss="0" />
+          <general forcerange="-10 10" />
+        </default>
+        <default class="left/visual">
+          <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" />
+        </default>
+        <default class="left/collision">
+          <geom type="capsule" group="3" />
+        </default>
+      </default>
+    </default>
+    <default class="right/main">
+      <default class="right/piper">
+        <joint armature="0.005" frictionloss="0.3" />
+        <general forcerange="-100 100" biastype="affine" biasprm="0 -1" />
+        <default class="right/finger">
+          <joint type="slide" frictionloss="0" />
+          <general forcerange="-10 10" />
+        </default>
+        <default class="right/visual">
+          <geom type="mesh" contype="0" conaffinity="0" group="2" density="0" />
+        </default>
+        <default class="right/collision">
+          <geom type="capsule" group="3" />
+        </default>
+      </default>
+    </default>
+  </default>
+
+  <asset>
+    <material name="left/gray_mat" rgba="0.59 0.59 0.59 1" />
+    <material name="left/light_gray_mat" rgba="0.98 0.98 0.98 1" />
+    <material name="left/light_medium_gray_mat" rgba="0.85 0.85 0.85 1" />
+    <material name="left/dark_gray_mat" rgba="0.086 0.086 0.086 1" />
+    <material name="left/darker_gray_mat" rgba="0.14 0.14 0.14 1" />
+    <material name="left/white_mat" />
+    <material name="left/red_mat" rgba="0.82 0.15 0.15 1" />
+    <material name="left/black_mat" rgba="0 0 0 1" />
+    <material name="left/light_blue" rgba="0.79 0.82 0.93 1" />
+    <material name="right/gray_mat" rgba="0.59 0.59 0.59 1" />
+    <material name="right/light_gray_mat" rgba="0.98 0.98 0.98 1" />
+    <material name="right/light_medium_gray_mat" rgba="0.85 0.85 0.85 1" />
+    <material name="right/dark_gray_mat" rgba="0.086 0.086 0.086 1" />
+    <material name="right/darker_gray_mat" rgba="0.14 0.14 0.14 1" />
+    <material name="right/white_mat" />
+    <material name="right/red_mat" rgba="0.82 0.15 0.15 1" />
+    <material name="right/black_mat" rgba="0 0 0 1" />
+    <material name="right/light_blue" rgba="0.79 0.82 0.93 1" />
+    <mesh name="left/link2_0" file="link2_0.obj" />
+    <mesh name="left/link2_1" file="link2_1.obj" />
+    <mesh name="left/link2_2" file="link2_2.obj" />
+    <mesh name="left/link2_3" file="link2_3.obj" />
+    <mesh name="left/link2_4" file="link2_4.obj" />
+    <mesh name="left/link2_5" file="link2_5.obj" />
+    <mesh name="left/link2_6" file="link2_6.obj" />
+    <mesh name="left/link2_7" file="link2_7.obj" />
+    <mesh name="left/link2_8" file="link2_8.obj" />
+    <mesh name="left/link2_9" file="link2_9.obj" />
+    <mesh name="left/link2_10" file="link2_10.obj" />
+    <mesh name="left/link2_11" file="link2_11.obj" />
+    <mesh name="left/link2_12" file="link2_12.obj" />
+    <mesh name="left/link2_13" file="link2_13.obj" />
+    <mesh name="left/link2_14" file="link2_14.obj" />
+    <mesh name="left/link2_15" file="link2_15.obj" />
+    <mesh name="left/link2_16" file="link2_16.obj" />
+    <mesh name="left/link2_17" file="link2_17.obj" />
+    <mesh name="left/link2_18" file="link2_18.obj" />
+    <mesh name="left/link2_19" file="link2_19.obj" />
+    <mesh name="left/link2_20" file="link2_20.obj" />
+    <mesh name="left/link2_21" file="link2_21.obj" />
+    <mesh name="left/link2_22" file="link2_22.obj" />
+    <mesh name="left/link2_23" file="link2_23.obj" />
+    <mesh name="left/link2_24" file="link2_24.obj" />
+    <mesh name="left/link2_25" file="link2_25.obj" />
+    <mesh name="left/link2_26" file="link2_26.obj" />
+    <mesh name="left/link2_27" file="link2_27.obj" />
+    <mesh name="left/link2_28" file="link2_28.obj" />
+    <mesh name="left/link2_29" file="link2_29.obj" />
+    <mesh name="left/link2_30" file="link2_30.obj" />
+    <mesh name="left/link2_31" file="link2_31.obj" />
+    <mesh name="left/link3_0" file="link3_0.obj" />
+    <mesh name="left/link3_1" file="link3_1.obj" />
+    <mesh name="left/link3_2" file="link3_2.obj" />
+    <mesh name="left/link3_3" file="link3_3.obj" />
+    <mesh name="left/link3_4" file="link3_4.obj" />
+    <mesh name="left/link3_5" file="link3_5.obj" />
+    <mesh name="left/link3_7" file="link3_7.obj" />
+    <mesh name="left/link3_8" file="link3_8.obj" />
+    <mesh name="left/link3_9" file="link3_9.obj" />
+    <mesh name="left/link3_10" file="link3_10.obj" />
+    <mesh name="left/link3_11" file="link3_11.obj" />
+    <mesh name="left/link3_12" file="link3_12.obj" />
+    <mesh name="left/link3_13" file="link3_13.obj" />
+    <mesh name="left/link3_14" file="link3_14.obj" />
+    <mesh name="left/link3_15" file="link3_15.obj" />
+    <mesh name="left/link3_16" file="link3_16.obj" />
+    <mesh name="left/link3_17" file="link3_17.obj" />
+    <mesh name="left/link3_18" file="link3_18.obj" />
+    <mesh name="left/link3_19" file="link3_19.obj" />
+    <mesh name="left/link3_20" file="link3_20.obj" />
+    <mesh name="left/link3_21" file="link3_21.obj" />
+    <mesh name="left/link3_22" file="link3_22.obj" />
+    <mesh name="left/link3_23" file="link3_23.obj" />
+    <mesh name="left/link3_24" file="link3_24.obj" />
+    <mesh name="left/link3_25" file="link3_25.obj" />
+    <mesh name="left/link3_26" file="link3_26.obj" />
+    <mesh name="left/link3_27" file="link3_27.obj" />
+    <mesh name="left/link3_28" file="link3_28.obj" />
+    <mesh name="left/link4_2" file="link4_2.obj" />
+    <mesh name="left/link4_3" file="link4_3.obj" />
+    <mesh name="left/link4_4" file="link4_4.obj" />
+    <mesh name="left/link4_5" file="link4_5.obj" />
+    <mesh name="left/link4_6" file="link4_6.obj" />
+    <mesh name="left/link5_2" file="link5_2.obj" />
+    <mesh name="left/link5_3" file="link5_3.obj" />
+    <mesh name="left/link5_4" file="link5_4.obj" />
+    <mesh name="left/link5_5" file="link5_5.obj" />
+    <mesh name="left/link5_6" file="link5_6.obj" />
+    <mesh name="left/link5_7" file="link5_7.obj" />
+    <mesh name="left/link5_8" file="link5_8.obj" />
+    <mesh name="left/base_link" file="base_link.stl" />
+    <mesh name="left/link1" file="link1.stl" />
+    <mesh name="left/link2" file="link2.stl" />
+    <mesh name="left/link2_gray" file="link2_gray.stl" />
+    <mesh name="left/link3" file="link3.stl" />
+    <mesh name="left/link4" file="link4.stl" />
+    <mesh name="left/link5" file="link5.stl" />
+    <mesh name="left/link6" file="link6.stl" />
+    <mesh name="left/link7" file="link7.stl" />
+    <mesh name="left/link8" file="link8.stl" />
+    <mesh name="right/link2_0" file="link2_0.obj" />
+    <mesh name="right/link2_1" file="link2_1.obj" />
+    <mesh name="right/link2_2" file="link2_2.obj" />
+    <mesh name="right/link2_3" file="link2_3.obj" />
+    <mesh name="right/link2_4" file="link2_4.obj" />
+    <mesh name="right/link2_5" file="link2_5.obj" />
+    <mesh name="right/link2_6" file="link2_6.obj" />
+    <mesh name="right/link2_7" file="link2_7.obj" />
+    <mesh name="right/link2_8" file="link2_8.obj" />
+    <mesh name="right/link2_9" file="link2_9.obj" />
+    <mesh name="right/link2_10" file="link2_10.obj" />
+    <mesh name="right/link2_11" file="link2_11.obj" />
+    <mesh name="right/link2_12" file="link2_12.obj" />
+    <mesh name="right/link2_13" file="link2_13.obj" />
+    <mesh name="right/link2_14" file="link2_14.obj" />
+    <mesh name="right/link2_15" file="link2_15.obj" />
+    <mesh name="right/link2_16" file="link2_16.obj" />
+    <mesh name="right/link2_17" file="link2_17.obj" />
+    <mesh name="right/link2_18" file="link2_18.obj" />
+    <mesh name="right/link2_19" file="link2_19.obj" />
+    <mesh name="right/link2_20" file="link2_20.obj" />
+    <mesh name="right/link2_21" file="link2_21.obj" />
+    <mesh name="right/link2_22" file="link2_22.obj" />
+    <mesh name="right/link2_23" file="link2_23.obj" />
+    <mesh name="right/link2_24" file="link2_24.obj" />
+    <mesh name="right/link2_25" file="link2_25.obj" />
+    <mesh name="right/link2_26" file="link2_26.obj" />
+    <mesh name="right/link2_27" file="link2_27.obj" />
+    <mesh name="right/link2_28" file="link2_28.obj" />
+    <mesh name="right/link2_29" file="link2_29.obj" />
+    <mesh name="right/link2_30" file="link2_30.obj" />
+    <mesh name="right/link2_31" file="link2_31.obj" />
+    <mesh name="right/link3_0" file="link3_0.obj" />
+    <mesh name="right/link3_1" file="link3_1.obj" />
+    <mesh name="right/link3_2" file="link3_2.obj" />
+    <mesh name="right/link3_3" file="link3_3.obj" />
+    <mesh name="right/link3_4" file="link3_4.obj" />
+    <mesh name="right/link3_5" file="link3_5.obj" />
+    <mesh name="right/link3_7" file="link3_7.obj" />
+    <mesh name="right/link3_8" file="link3_8.obj" />
+    <mesh name="right/link3_9" file="link3_9.obj" />
+    <mesh name="right/link3_10" file="link3_10.obj" />
+    <mesh name="right/link3_11" file="link3_11.obj" />
+    <mesh name="right/link3_12" file="link3_12.obj" />
+    <mesh name="right/link3_13" file="link3_13.obj" />
+    <mesh name="right/link3_14" file="link3_14.obj" />
+    <mesh name="right/link3_15" file="link3_15.obj" />
+    <mesh name="right/link3_16" file="link3_16.obj" />
+    <mesh name="right/link3_17" file="link3_17.obj" />
+    <mesh name="right/link3_18" file="link3_18.obj" />
+    <mesh name="right/link3_19" file="link3_19.obj" />
+    <mesh name="right/link3_20" file="link3_20.obj" />
+    <mesh name="right/link3_21" file="link3_21.obj" />
+    <mesh name="right/link3_22" file="link3_22.obj" />
+    <mesh name="right/link3_23" file="link3_23.obj" />
+    <mesh name="right/link3_24" file="link3_24.obj" />
+    <mesh name="right/link3_25" file="link3_25.obj" />
+    <mesh name="right/link3_26" file="link3_26.obj" />
+    <mesh name="right/link3_27" file="link3_27.obj" />
+    <mesh name="right/link3_28" file="link3_28.obj" />
+    <mesh name="right/link4_2" file="link4_2.obj" />
+    <mesh name="right/link4_3" file="link4_3.obj" />
+    <mesh name="right/link4_4" file="link4_4.obj" />
+    <mesh name="right/link4_5" file="link4_5.obj" />
+    <mesh name="right/link4_6" file="link4_6.obj" />
+    <mesh name="right/link5_2" file="link5_2.obj" />
+    <mesh name="right/link5_3" file="link5_3.obj" />
+    <mesh name="right/link5_4" file="link5_4.obj" />
+    <mesh name="right/link5_5" file="link5_5.obj" />
+    <mesh name="right/link5_6" file="link5_6.obj" />
+    <mesh name="right/link5_7" file="link5_7.obj" />
+    <mesh name="right/link5_8" file="link5_8.obj" />
+    <mesh name="right/base_link" file="base_link.stl" />
+    <mesh name="right/link1" file="link1.stl" />
+    <mesh name="right/link2" file="link2.stl" />
+    <mesh name="right/link2_gray" file="link2_gray.stl" />
+    <mesh name="right/link3" file="link3.stl" />
+    <mesh name="right/link4" file="link4.stl" />
+    <mesh name="right/link5" file="link5.stl" />
+    <mesh name="right/link6" file="link6.stl" />
+    <mesh name="right/link7" file="link7.stl" />
+    <mesh name="right/link8" file="link8.stl" />
+  </asset>
+
+  <worldbody>
+    <geom name="floor" size="6 6 0.1" type="plane" rgba="0.55 0.57 0.6 1" />
+    <light pos="0 0 3" dir="0 0 -1" type="directional" />
+    <body name="mobile_base" pos="0 0 0.05">
+      <joint name="joint_x" pos="0 0 0" axis="1 0 0" type="slide" limited="true" range="-20 20" />
+      <joint name="joint_y" pos="0 0 0" axis="0 1 0" type="slide" limited="true" range="-20 20" />
+      <joint name="joint_th" pos="0 0 0" axis="0 0 1" />
+      <geom name="base_box" size="0.2 0.2 0.09" pos="0 0 0.09" type="box" rgba="0.13 0.14 0.17 1" />
+      <geom size="0.05 0.025" pos="-0.15 -0.15 0" quat="0.707107 0.707107 0 0" type="cylinder" contype="0" conaffinity="0" rgba="0.04 0.04 0.05 1" />
+      <geom size="0.05 0.025" pos="-0.15 0.15 0" quat="0.707107 0.707107 0 0" type="cylinder" contype="0" conaffinity="0" rgba="0.04 0.04 0.05 1" />
+      <geom size="0.05 0.025" pos="0.15 -0.15 0" quat="0.707107 0.707107 0 0" type="cylinder" contype="0" conaffinity="0" rgba="0.04 0.04 0.05 1" />
+      <geom size="0.05 0.025" pos="0.15 0.15 0" quat="0.707107 0.707107 0 0" type="cylinder" contype="0" conaffinity="0" rgba="0.04 0.04 0.05 1" />
+      <geom name="mast" size="0.05 0.1 0.725" pos="-0.13 0 0.905" type="box" rgba="0.3 0.32 0.36 1" />
+      <body name="lift" pos="0 0 0.18">
+        <joint name="lift_z" pos="0 0 0" axis="0 0 1" type="slide" limited="true" range="0 1.2" />
+        <geom name="carriage" size="0.05 0.14 0.065" pos="-0.1 0 0.045" type="box" rgba="0.2 0.22 0.26 1" />
+        <geom name="lift_plate" size="0.08 0.22 0.015" pos="0.12 0 0.05" type="box" rgba="0.22 0.24 0.28 1" />
+        <geom name="front_bumper" size="0.06 0.22 0.015" pos="0.18 0 0.05" type="box" rgba="0.22 0.24 0.28 0" />
+        <geom name="left_arm_base_col" size="0.05 0.075" pos="0.16 0.16 0.125" type="cylinder" rgba="0.85 0.45 0.2 0" />
+        <geom name="right_arm_base_col" size="0.05 0.075" pos="0.16 -0.16 0.125" type="cylinder" rgba="0.85 0.45 0.2 0" />
+        <camera name="center_cam" pos="0.21 0 0.27" quat="0.627189 0.326549 -0.326549 -0.627189" fovy="80" />
+        <light name="left/spotlight" target="left/link8" pos="0.16 0.16 1.065" dir="0 0 -1" mode="targetbodycom" />
+        <body name="left/base_link" childclass="left/piper" pos="0.16 0.16 0.065" gravcomp="1">
+          <inertial pos="-0.00979275 1.82906e-06 0.04101" quat="0.692988 -0.137524 -0.137826 0.69416" mass="0.162549" diaginertia="0.000269445 0.000227478 0.000221437" />
+          <geom class="left/visual" material="left/gray_mat" mesh="left/base_link" />
+          <geom class="left/collision" size="0.0357691 0.024065" pos="-0.0107422 1.86147e-06 0.0395259" quat="0.536726 0.460902 0.460261 0.536334" />
+          <body name="left/link1" pos="0 0 0.123" quat="0.707105 0 0 -0.707108" gravcomp="1">
+            <inertial pos="0.00131676 0.000310289 -0.00922875" quat="0.557105 0.432155 0.377373 0.600388" mass="0.097868" diaginertia="9.25942e-05 8.3083e-05 7.69469e-05" />
+            <joint name="left/joint1" pos="0 0 0" axis="0 0 1" range="-2.618 2.618" />
+            <geom class="left/visual" material="left/gray_mat" mesh="left/link1" />
+            <geom class="left/collision" size="0.0271645 0.0182943" pos="0.00101464 -0.000188218 -0.00563398" quat="0.519141 0.484098 0.499512 0.496617" />
+            <body name="left/link2" quat="0.499998 0.5 -0.500002 -0.5" gravcomp="1">
+              <inertial pos="0.148794 -0.00242027 0.00175155" quat="-0.0249063 0.70684 0.00803509 0.706889" mass="0.290889" diaginertia="0.00177549 0.00173142 0.00014552" />
+              <joint name="left/joint2" pos="0 0 0" axis="0 0 1" range="0 3.14" />
+              <geom class="left/visual" material="left/gray_mat" mesh="left/link2_0" />
+              <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link2_1" />
+              <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link2_2" />
+              <geom class="left/visual" material="left/dark_gray_mat" mesh="left/link2_3" />
+              <geom class="left/visual" material="left/dark_gray_mat" mesh="left/link2_4" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_5" />
+              <geom class="left/visual" material="left/dark_gray_mat" mesh="left/link2_6" />
+              <geom class="left/visual" material="left/gray_mat" mesh="left/link2_7" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_8" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_9" />
+              <geom class="left/visual" material="left/gray_mat" mesh="left/link2_10" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_11" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_12" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_13" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_14" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_15" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_16" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_17" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_18" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_19" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_20" />
+              <geom class="left/visual" material="left/gray_mat" mesh="left/link2_21" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_22" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_23" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_24" />
+              <geom class="left/visual" material="left/dark_gray_mat" mesh="left/link2_25" />
+              <geom class="left/visual" material="left/red_mat" mesh="left/link2_26" />
+              <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link2_27" />
+              <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link2_28" />
+              <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link2_29" />
+              <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link2_30" />
+              <geom class="left/visual" material="left/light_medium_gray_mat" mesh="left/link2_31" />
+              <geom class="left/collision" size="0.0354545 0.136662" pos="0.152179 -0.00040773 0.000313761" quat="0.486718 0.483816 0.516937 0.511668" />
+              <body name="left/link3" pos="0.28358 0.028726 0" quat="0.998726 0 0 0.0504536" gravcomp="1">
+                <inertial pos="-0.0996835 0.0349477 0.000508026" quat="0.0777021 0.702287 -0.0990541 0.700674" mass="0.290848" diaginertia="0.000241946 0.000222224 0.000100384" />
+                <joint name="left/joint3" pos="0 0 0" axis="0 0 1" range="-2.697 0" />
+                <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link3_0" />
+                <geom class="left/visual" material="left/red_mat" mesh="left/link3_1" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_2" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_3" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_4" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_5" />
+                <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link3_7" />
+                <geom class="left/visual" material="left/white_mat" mesh="left/link3_8" />
+                <geom class="left/visual" material="left/red_mat" mesh="left/link3_9" />
+                <geom class="left/visual" material="left/white_mat" mesh="left/link3_10" />
+                <geom class="left/visual" material="left/white_mat" mesh="left/link3_11" />
+                <geom class="left/visual" material="left/white_mat" mesh="left/link3_12" />
+                <geom class="left/visual" material="left/white_mat" mesh="left/link3_13" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_14" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_15" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_16" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_17" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_18" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_19" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_20" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_21" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_22" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_23" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_24" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_25" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_26" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_27" />
+                <geom class="left/visual" material="left/gray_mat" mesh="left/link3_28" />
+                <geom class="left/collision" size="0.0246371 0.102428" pos="-0.0767504 0.02843 0.000535139" quat="0.569519 0.572735 0.410029 0.423674" />
+                <body name="left/link4" pos="-0.24221 0.068514 0" quat="0.544767 -0.544769 -0.450809 0.450808" gravcomp="1">
+                  <inertial pos="0.000276465 -0.00102804 -0.00472831" quat="0.492305 0.505285 0.503294 0.499017" mass="0.127087" diaginertia="4.87057e-05 4.10595e-05 3.82001e-05" />
+                  <joint name="left/joint4" pos="0 0 0" axis="0 0 1" range="-1.832 1.832" />
+                  <geom class="left/visual" material="left/gray_mat" mesh="left/link4_2" />
+                  <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link4_3" />
+                  <geom class="left/visual" material="left/gray_mat" mesh="left/link4_4" />
+                  <geom class="left/visual" material="left/gray_mat" mesh="left/link4_5" />
+                  <geom class="left/visual" material="left/gray_mat" mesh="left/link4_6" />
+                  <geom class="left/collision" size="0.0238936 0.016908" pos="0.000761852 -0.00691041 -0.0082418" quat="0.955364 0.287171 -0.0612394 0.03258" />
+                  <body name="left/link5" quat="0.707105 0.707108 0 0" gravcomp="1">
+                    <inertial pos="8.82262e-05 0.0566829 -0.0019612" quat="0.507447 0.490986 0.506887 0.494466" mass="0.144711" diaginertia="0.001 0.001 0.001" />
+                    <joint name="left/joint5" pos="0 0 0" axis="0 0 1" range="-1.22 1.22" />
+                    <geom class="left/visual" material="left/black_mat" mesh="left/link5_2" />
+                    <geom class="left/visual" material="left/black_mat" mesh="left/link5_3" />
+                    <geom class="left/visual" material="left/darker_gray_mat" mesh="left/link5_4" />
+                    <geom class="left/visual" material="left/gray_mat" mesh="left/link5_5" />
+                    <geom class="left/visual" material="left/light_gray_mat" mesh="left/link5_6" />
+                    <geom class="left/visual" material="left/gray_mat" mesh="left/link5_7" />
+                    <geom class="left/visual" material="left/gray_mat" mesh="left/link5_8" />
+                    <geom class="left/collision" size="0.0224253 0.0337559" pos="0.000165456 0.0435329 -0.00463601" quat="0.351922 0.544329 -0.638336 0.415191" />
+                    <body name="left/link6" pos="0 0.091 0.0014165" quat="0 0 -0.707105 -0.707108" gravcomp="1">
+                      <inertial pos="0.0010312 0.0121761 0.0315481" quat="0.0230402 0.707091 0.0373344 0.70576" mass="1.2" diaginertia="0.001 0.001 0.001" />
+                      <joint name="left/joint6" pos="0 0 0" axis="0 0 1" range="-3.14 3.14" />
+                      <geom class="left/visual" quat="0.707105 0 0 0.707108" material="left/gray_mat" mesh="left/link6" />
+                      <geom class="left/collision" size="0.0264136 0.0296273" pos="-0.000316499 -5.15037e-08 0.0332864" quat="0.00759712 -0.00727331 0.707074 0.707062" />
+                      <camera name="wrist_cam_left" target="left/link8" pos="-0.06 0 -0.0337575" mode="targetbody" fovy="70" />
+                      <body name="left/link7" pos="0 0 0.13503" quat="1.89468e-08 1.89469e-08 0.707108 0.707105" gravcomp="1">
+                        <inertial pos="-0.000277778 -0.0467673 -0.00921029" quat="0.46134 0.536174 -0.553273 0.439968" mass="0.0264823" diaginertia="0.001 0.001 0.001" />
+                        <joint name="left/joint7" class="left/finger" pos="0 0 0" axis="0 0 -1" range="0 0.075" />
+                        <geom class="left/visual" material="left/gray_mat" mesh="left/link7" />
+                        <geom class="left/collision" size="0.012 0.015 0.0025" pos="0 -0.015 -0.0025" type="box" rgba="1 0 0 0.2" />
+                        <geom class="left/collision" size="0.015 0.015 0.0025" pos="0 -0.045 -0.0025" type="box" rgba="0 0 1 0.2" />
+                        <geom name="left_link7_spad_0_0" size="0.003" pos="-0.008 -0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_0_1" size="0.003" pos="-0.008 -0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_0_2" size="0.003" pos="-0.008 -0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_0_3" size="0.003" pos="-0.008 -0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_1_0" size="0.003" pos="0 -0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_1_1" size="0.003" pos="0 -0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_1_2" size="0.003" pos="0 -0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_1_3" size="0.003" pos="0 -0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_2_0" size="0.003" pos="0.008 -0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_2_1" size="0.003" pos="0.008 -0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_2_2" size="0.003" pos="0.008 -0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link7_spad_2_3" size="0.003" pos="0.008 -0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                      </body>
+                      <body name="left/link8" pos="0 0 0.13503" quat="1.89468e-08 -1.89469e-08 -0.707108 0.707105" gravcomp="1">
+                        <inertial pos="0.000277817 0.0467674 -0.0092103" quat="0.553273 0.439968 -0.46134 0.536174" mass="0.0264822" diaginertia="0.001 0.001 0.001" />
+                        <joint name="left/joint8" class="left/finger" pos="0 0 0" axis="0 0 1" range="-0.075 0" />
+                        <geom class="left/visual" material="left/gray_mat" mesh="left/link8" />
+                        <geom class="left/collision" size="0.012 0.015 0.0025" pos="0 0.015 -0.0025" type="box" rgba="1 0 0 0.2" />
+                        <geom class="left/collision" size="0.015 0.015 0.0025" pos="0 0.045 -0.0025" type="box" rgba="0 0 1 0.2" />
+                        <geom name="left_link8_spad_0_0" size="0.003" pos="-0.008 0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_0_1" size="0.003" pos="-0.008 0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_0_2" size="0.003" pos="-0.008 0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_0_3" size="0.003" pos="-0.008 0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_1_0" size="0.003" pos="0 0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_1_1" size="0.003" pos="0 0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_1_2" size="0.003" pos="0 0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_1_3" size="0.003" pos="0 0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_2_0" size="0.003" pos="0.008 0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_2_1" size="0.003" pos="0.008 0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_2_2" size="0.003" pos="0.008 0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="left_link8_spad_2_3" size="0.003" pos="0.008 0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <light name="right/spotlight" target="right/link8" pos="0.16 -0.16 1.065" dir="0 0 -1" mode="targetbodycom" />
+        <body name="right/base_link" childclass="right/piper" pos="0.16 -0.16 0.065" gravcomp="1">
+          <inertial pos="-0.00979275 1.82906e-06 0.04101" quat="0.692988 -0.137524 -0.137826 0.69416" mass="0.162549" diaginertia="0.000269445 0.000227478 0.000221437" />
+          <geom class="right/visual" material="right/gray_mat" mesh="right/base_link" />
+          <geom class="right/collision" size="0.0357691 0.024065" pos="-0.0107422 1.86147e-06 0.0395259" quat="0.536726 0.460902 0.460261 0.536334" />
+          <body name="right/link1" pos="0 0 0.123" quat="0.707105 0 0 -0.707108" gravcomp="1">
+            <inertial pos="0.00131676 0.000310289 -0.00922875" quat="0.557105 0.432155 0.377373 0.600388" mass="0.097868" diaginertia="9.25942e-05 8.3083e-05 7.69469e-05" />
+            <joint name="right/joint1" pos="0 0 0" axis="0 0 1" range="-2.618 2.618" />
+            <geom class="right/visual" material="right/gray_mat" mesh="right/link1" />
+            <geom class="right/collision" size="0.0271645 0.0182943" pos="0.00101464 -0.000188218 -0.00563398" quat="0.519141 0.484098 0.499512 0.496617" />
+            <body name="right/link2" quat="0.499998 0.5 -0.500002 -0.5" gravcomp="1">
+              <inertial pos="0.148794 -0.00242027 0.00175155" quat="-0.0249063 0.70684 0.00803509 0.706889" mass="0.290889" diaginertia="0.00177549 0.00173142 0.00014552" />
+              <joint name="right/joint2" pos="0 0 0" axis="0 0 1" range="0 3.14" />
+              <geom class="right/visual" material="right/gray_mat" mesh="right/link2_0" />
+              <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link2_1" />
+              <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link2_2" />
+              <geom class="right/visual" material="right/dark_gray_mat" mesh="right/link2_3" />
+              <geom class="right/visual" material="right/dark_gray_mat" mesh="right/link2_4" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_5" />
+              <geom class="right/visual" material="right/dark_gray_mat" mesh="right/link2_6" />
+              <geom class="right/visual" material="right/gray_mat" mesh="right/link2_7" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_8" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_9" />
+              <geom class="right/visual" material="right/gray_mat" mesh="right/link2_10" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_11" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_12" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_13" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_14" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_15" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_16" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_17" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_18" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_19" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_20" />
+              <geom class="right/visual" material="right/gray_mat" mesh="right/link2_21" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_22" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_23" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_24" />
+              <geom class="right/visual" material="right/dark_gray_mat" mesh="right/link2_25" />
+              <geom class="right/visual" material="right/red_mat" mesh="right/link2_26" />
+              <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link2_27" />
+              <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link2_28" />
+              <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link2_29" />
+              <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link2_30" />
+              <geom class="right/visual" material="right/light_medium_gray_mat" mesh="right/link2_31" />
+              <geom class="right/collision" size="0.0354545 0.136662" pos="0.152179 -0.00040773 0.000313761" quat="0.486718 0.483816 0.516937 0.511668" />
+              <body name="right/link3" pos="0.28358 0.028726 0" quat="0.998726 0 0 0.0504536" gravcomp="1">
+                <inertial pos="-0.0996835 0.0349477 0.000508026" quat="0.0777021 0.702287 -0.0990541 0.700674" mass="0.290848" diaginertia="0.000241946 0.000222224 0.000100384" />
+                <joint name="right/joint3" pos="0 0 0" axis="0 0 1" range="-2.697 0" />
+                <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link3_0" />
+                <geom class="right/visual" material="right/red_mat" mesh="right/link3_1" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_2" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_3" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_4" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_5" />
+                <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link3_7" />
+                <geom class="right/visual" material="right/white_mat" mesh="right/link3_8" />
+                <geom class="right/visual" material="right/red_mat" mesh="right/link3_9" />
+                <geom class="right/visual" material="right/white_mat" mesh="right/link3_10" />
+                <geom class="right/visual" material="right/white_mat" mesh="right/link3_11" />
+                <geom class="right/visual" material="right/white_mat" mesh="right/link3_12" />
+                <geom class="right/visual" material="right/white_mat" mesh="right/link3_13" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_14" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_15" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_16" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_17" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_18" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_19" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_20" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_21" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_22" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_23" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_24" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_25" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_26" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_27" />
+                <geom class="right/visual" material="right/gray_mat" mesh="right/link3_28" />
+                <geom class="right/collision" size="0.0246371 0.102428" pos="-0.0767504 0.02843 0.000535139" quat="0.569519 0.572735 0.410029 0.423674" />
+                <body name="right/link4" pos="-0.24221 0.068514 0" quat="0.544767 -0.544769 -0.450809 0.450808" gravcomp="1">
+                  <inertial pos="0.000276465 -0.00102804 -0.00472831" quat="0.492305 0.505285 0.503294 0.499017" mass="0.127087" diaginertia="4.87057e-05 4.10595e-05 3.82001e-05" />
+                  <joint name="right/joint4" pos="0 0 0" axis="0 0 1" range="-1.832 1.832" />
+                  <geom class="right/visual" material="right/gray_mat" mesh="right/link4_2" />
+                  <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link4_3" />
+                  <geom class="right/visual" material="right/gray_mat" mesh="right/link4_4" />
+                  <geom class="right/visual" material="right/gray_mat" mesh="right/link4_5" />
+                  <geom class="right/visual" material="right/gray_mat" mesh="right/link4_6" />
+                  <geom class="right/collision" size="0.0238936 0.016908" pos="0.000761852 -0.00691041 -0.0082418" quat="0.955364 0.287171 -0.0612394 0.03258" />
+                  <body name="right/link5" quat="0.707105 0.707108 0 0" gravcomp="1">
+                    <inertial pos="8.82262e-05 0.0566829 -0.0019612" quat="0.507447 0.490986 0.506887 0.494466" mass="0.144711" diaginertia="0.001 0.001 0.001" />
+                    <joint name="right/joint5" pos="0 0 0" axis="0 0 1" range="-1.22 1.22" />
+                    <geom class="right/visual" material="right/black_mat" mesh="right/link5_2" />
+                    <geom class="right/visual" material="right/black_mat" mesh="right/link5_3" />
+                    <geom class="right/visual" material="right/darker_gray_mat" mesh="right/link5_4" />
+                    <geom class="right/visual" material="right/gray_mat" mesh="right/link5_5" />
+                    <geom class="right/visual" material="right/light_gray_mat" mesh="right/link5_6" />
+                    <geom class="right/visual" material="right/gray_mat" mesh="right/link5_7" />
+                    <geom class="right/visual" material="right/gray_mat" mesh="right/link5_8" />
+                    <geom class="right/collision" size="0.0224253 0.0337559" pos="0.000165456 0.0435329 -0.00463601" quat="0.351922 0.544329 -0.638336 0.415191" />
+                    <body name="right/link6" pos="0 0.091 0.0014165" quat="0 0 -0.707105 -0.707108" gravcomp="1">
+                      <inertial pos="0.0010312 0.0121761 0.0315481" quat="0.0230402 0.707091 0.0373344 0.70576" mass="1.2" diaginertia="0.001 0.001 0.001" />
+                      <joint name="right/joint6" pos="0 0 0" axis="0 0 1" range="-3.14 3.14" />
+                      <geom class="right/visual" quat="0.707105 0 0 0.707108" material="right/gray_mat" mesh="right/link6" />
+                      <geom class="right/collision" size="0.0264136 0.0296273" pos="-0.000316499 -5.15037e-08 0.0332864" quat="0.00759712 -0.00727331 0.707074 0.707062" />
+                      <camera name="wrist_cam_right" target="right/link8" pos="-0.06 0 -0.0337575" mode="targetbody" fovy="70" />
+                      <body name="right/link7" pos="0 0 0.13503" quat="1.89468e-08 1.89469e-08 0.707108 0.707105" gravcomp="1">
+                        <inertial pos="-0.000277778 -0.0467673 -0.00921029" quat="0.46134 0.536174 -0.553273 0.439968" mass="0.0264823" diaginertia="0.001 0.001 0.001" />
+                        <joint name="right/joint7" class="right/finger" pos="0 0 0" axis="0 0 -1" range="0 0.075" />
+                        <geom class="right/visual" material="right/gray_mat" mesh="right/link7" />
+                        <geom class="right/collision" size="0.012 0.015 0.0025" pos="0 -0.015 -0.0025" type="box" rgba="1 0 0 0.2" />
+                        <geom class="right/collision" size="0.015 0.015 0.0025" pos="0 -0.045 -0.0025" type="box" rgba="0 0 1 0.2" />
+                        <geom name="right_link7_spad_0_0" size="0.003" pos="-0.008 -0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_0_1" size="0.003" pos="-0.008 -0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_0_2" size="0.003" pos="-0.008 -0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_0_3" size="0.003" pos="-0.008 -0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_1_0" size="0.003" pos="0 -0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_1_1" size="0.003" pos="0 -0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_1_2" size="0.003" pos="0 -0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_1_3" size="0.003" pos="0 -0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_2_0" size="0.003" pos="0.008 -0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_2_1" size="0.003" pos="0.008 -0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_2_2" size="0.003" pos="0.008 -0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link7_spad_2_3" size="0.003" pos="0.008 -0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                      </body>
+                      <body name="right/link8" pos="0 0 0.13503" quat="1.89468e-08 -1.89469e-08 -0.707108 0.707105" gravcomp="1">
+                        <inertial pos="0.000277817 0.0467674 -0.0092103" quat="0.553273 0.439968 -0.46134 0.536174" mass="0.0264822" diaginertia="0.001 0.001 0.001" />
+                        <joint name="right/joint8" class="right/finger" pos="0 0 0" axis="0 0 1" range="-0.075 0" />
+                        <geom class="right/visual" material="right/gray_mat" mesh="right/link8" />
+                        <geom class="right/collision" size="0.012 0.015 0.0025" pos="0 0.015 -0.0025" type="box" rgba="1 0 0 0.2" />
+                        <geom class="right/collision" size="0.015 0.015 0.0025" pos="0 0.045 -0.0025" type="box" rgba="0 0 1 0.2" />
+                        <geom name="right_link8_spad_0_0" size="0.003" pos="-0.008 0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_0_1" size="0.003" pos="-0.008 0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_0_2" size="0.003" pos="-0.008 0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_0_3" size="0.003" pos="-0.008 0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_1_0" size="0.003" pos="0 0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_1_1" size="0.003" pos="0 0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_1_2" size="0.003" pos="0 0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_1_3" size="0.003" pos="0 0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_2_0" size="0.003" pos="0.008 0.008 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_2_1" size="0.003" pos="0.008 0.02 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_2_2" size="0.003" pos="0.008 0.032 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                        <geom name="right_link8_spad_2_3" size="0.003" pos="0.008 0.044 0.004" condim="4" priority="2" friction="4 1 0.05" rgba="1 0.25 0.2 1" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <contact>
+    <exclude body1="left/base_link" body2="left/link1" />
+    <exclude body1="right/base_link" body2="right/link1" />
+  </contact>
+
+  <equality>
+    <joint joint1="left/joint8" joint2="left/joint7" polycoef="0 -1 0 0 0" />
+    <joint joint1="right/joint8" joint2="right/joint7" polycoef="0 -1 0 0 0" />
+  </equality>
+
+  <actuator>
+    <general name="left/joint1" class="left/piper" joint="left/joint1" ctrlrange="-2.618 2.618" gainprm="80" biasprm="0 -80 -5" />
+    <general name="left/joint2" class="left/piper" joint="left/joint2" ctrlrange="0 3.14" gainprm="80" biasprm="0 -80 -5" />
+    <general name="left/joint3" class="left/piper" joint="left/joint3" ctrlrange="-2.697 0" gainprm="80" biasprm="0 -80 -5" />
+    <general name="left/joint4" class="left/piper" joint="left/joint4" ctrlrange="-1.832 1.832" gainprm="40" biasprm="0 -40 -5" />
+    <general name="left/joint5" class="left/piper" joint="left/joint5" ctrlrange="-1.22 1.22" gainprm="10" biasprm="0 -10 -1.5" />
+    <general name="left/joint6" class="left/piper" joint="left/joint6" ctrlrange="-3.14 3.14" gainprm="10" biasprm="0 -10 -1.5" />
+    <general name="left/gripper" class="left/finger" joint="left/joint7" ctrlrange="0 0.075" gainprm="40" biasprm="0 -40 -5" />
+    <general name="right/joint1" class="right/piper" joint="right/joint1" ctrlrange="-2.618 2.618" gainprm="80" biasprm="0 -80 -5" />
+    <general name="right/joint2" class="right/piper" joint="right/joint2" ctrlrange="0 3.14" gainprm="80" biasprm="0 -80 -5" />
+    <general name="right/joint3" class="right/piper" joint="right/joint3" ctrlrange="-2.697 0" gainprm="80" biasprm="0 -80 -5" />
+    <general name="right/joint4" class="right/piper" joint="right/joint4" ctrlrange="-1.832 1.832" gainprm="40" biasprm="0 -40 -5" />
+    <general name="right/joint5" class="right/piper" joint="right/joint5" ctrlrange="-1.22 1.22" gainprm="10" biasprm="0 -10 -1.5" />
+    <general name="right/joint6" class="right/piper" joint="right/joint6" ctrlrange="-3.14 3.14" gainprm="10" biasprm="0 -10 -1.5" />
+    <general name="right/gripper" class="right/finger" joint="right/joint7" ctrlrange="0 0.075" gainprm="40" biasprm="0 -40 -5" />
+    <general name="base_joint_x_act" joint="joint_x" forcerange="-3000 3000" gainprm="20000" biasprm="0 -20000 -4000" />
+    <general name="base_joint_y_act" joint="joint_y" forcerange="-3000 3000" gainprm="20000" biasprm="0 -20000 -4000" />
+    <general name="base_joint_th_act" joint="joint_th" forcerange="-1500 1500" gainprm="8000" biasprm="0 -8000 -1600" />
+    <general name="base_lift_z_act" joint="lift_z" forcerange="-4000 4000" gainprm="30000" biasprm="0 -30000 -3000" />
+  </actuator>
+
+  <keyframe>
+    <key name="left/home" qpos="0 0 0 0 0 1.57 -1.3485 0 0 0 0 0 0 0 0 0 0 0 0 0" ctrl="0 1.57 -1.3485 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" />
+    <key name="right/home" qpos="0 0 0 0 0 0 0 0 0 0 0 0 0 1.57 -1.3485 0 0 0 0 0" ctrl="0 0 0 0 0 0 0 0 1.57 -1.3485 0 0 0 0 0 0 0 0" />
+  </keyframe>
+</mujoco>
