@@ -1,7 +1,5 @@
 # robot puzzle
 
-![preview](preview.png)
-
 Self-contained, reproducible pick-and-place puzzle for robotics.
 
 ## The task
@@ -9,9 +7,9 @@ A **mobile manipulator** has to **reset the room**: starting from a randomized s
 where every free object has been scattered across the floor and surfaces, pick up each
 object and put it back where it belongs, until the room is tidy again.
 
-| Start — after randomization | Goal — clean room |
-| --- | --- |
-| ![after randomization](after_randomization.png) | ![clean room](clean.png) |
+| Start — after randomization | Scene | Goal — clean room |
+| --- | --- | --- |
+| ![after randomization](after_randomization.png) | ![preview](preview.png) | ![clean room](clean.png) |
 
 One command runs the whole pipeline:
 1. **Randomize** every free object in the scene (fixed `--seed`).
